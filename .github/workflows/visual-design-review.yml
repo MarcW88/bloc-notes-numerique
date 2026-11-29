@@ -94,6 +94,7 @@ jobs:
       - name: Capture ${{ matrix.scope }} pages
         run: >-
           node .agents/skills/site-design-review/scripts/run-visual-review.mjs
+          --scopes-file visual-review-scopes.json
           --scope ${{ matrix.scope }}
           --output .artifacts/design-review/${{ matrix.scope }}
 

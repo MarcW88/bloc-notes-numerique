@@ -1,8 +1,7 @@
 ---
 name: guide-analysis-workflow
-description: Workflow unique d'analyse des pages /guides/ de bloc-notes-numeriques.fr. Audite une URL ou le cluster, contrôle intention, rôle pédagogique, frontières avec usages/comparatifs/marques, preuves, fraîcheur, valeur affiliée, industrialisation éditoriale et SEO, puis décide KEEP, LIGHT_UPDATE, DEEP_REWRITE, MERGE ou NOINDEX. En mode PUBLISH_REVIEW, sert de gate final avant validation humaine.
+description: Workflow unique d'analyse des pages /guides/ du site défini dans site-profile.md. Audite une URL ou le cluster, contrôle intention, rôle pédagogique, frontières avec usages/comparatifs/marques, preuves, fraîcheur, valeur affiliée, industrialisation éditoriale et SEO, puis décide KEEP, LIGHT_UPDATE, DEEP_REWRITE, MERGE ou NOINDEX. En mode PUBLISH_REVIEW, sert de gate final avant validation humaine.
 metadata:
-  adapted_for: bloc-notes-numeriques.fr
   orchestration_target: ">=80% existing GitHub skills"
   custom_scope: "orchestration + guide integrity + category boundaries + cluster similarity"
 ---
@@ -204,7 +203,7 @@ Vérifier surtout :
 
 Un guide traite une **sous-question autonome**. Une page usage traite le job complet et les frictions propres à une situation.
 
-Exemple : annotation PDF comme procédure → Guide ; manière dont les PDF changent le workflow étudiant → Usage.
+Voir dans la section « Frontières éditoriales » de `site-profile.md` les exemples qui distinguent une procédure de son contexte d’usage.
 
 ## Guide vs Comparatif
 

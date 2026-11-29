@@ -4,10 +4,11 @@ description: "Run a single-page on-page SEO audit or optimization covering title
 category: seo-foundation
 metadata:
   upstream: https://github.com/rampstackco/claude-skills/tree/main/skills/seo-onpage
-  vendored_for: bloc-notes-numeriques.fr
 ---
 
 # On-Page SEO
+
+Lire `site-profile.md` pour le périmètre éditorial du site, ses rubriques actives et ses sources prioritaires.
 
 Use this skill after the page's target query and role are known. Optimize for relevance, click-through and crawler comprehension without keyword quotas or template-driven headings.
 

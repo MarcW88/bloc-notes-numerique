@@ -1,5 +1,9 @@
 # Instructions du dépôt
 
+Le HTML commité est la source de vérité. Ne jamais lancer _generate.py, apply_*_content.py ou les workflows regenerate-* sur une page existante. Avant PUBLISH_REVIEW, exécuter le render_command de la rubrique (editorial-execution.json), puis calculer rendered_sha256 sur le HTML obtenu.
+
+Lire site-profile.md avant toute tâche éditoriale.
+
 Ce dépôt contient le site éditorial et d’affiliation bloc-notes-numeriques.fr.
 
 ## Design

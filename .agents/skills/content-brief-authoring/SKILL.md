@@ -4,10 +4,11 @@ description: "Build a per-piece editorial brief that guides a writer without blo
 category: content
 metadata:
   upstream: https://github.com/rampstackco/claude-skills/tree/main/skills/content-brief-authoring
-  vendored_for: bloc-notes-numeriques.fr
 ---
 
 # Content Brief Authoring
+
+Lire `site-profile.md` pour le périmètre éditorial du site, ses rubriques actives et ses sources prioritaires.
 
 A brief exists to reduce drift before writing. It should contain only information that changes the resulting piece.
 

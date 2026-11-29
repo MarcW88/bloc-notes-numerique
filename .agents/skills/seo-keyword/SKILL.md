@@ -6,10 +6,11 @@ catalog_summary: "Discovery, intent classification, clustering, prioritization"
 display_order: 3
 metadata:
   upstream: https://github.com/rampstackco/claude-skills/tree/main/skills/seo-keyword
-  vendored_for: bloc-notes-numeriques.fr
 ---
 
 # Keyword Research
+
+Lire `site-profile.md` pour le périmètre éditorial du site, ses rubriques actives et ses sources prioritaires.
 
 Find the queries worth ranking for, classify them by intent, cluster them into topics, and prioritize what to produce. Stack-agnostic. Tool-agnostic (works with any keyword tool).
 

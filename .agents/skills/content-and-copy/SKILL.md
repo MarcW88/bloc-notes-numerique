@@ -4,10 +4,11 @@ description: "Write or edit website and editorial content with attention to read
 category: content
 metadata:
   upstream: https://github.com/rampstackco/claude-skills/tree/main/skills/content-and-copy
-  vendored_for: bloc-notes-numeriques.fr
 ---
 
 # Content and Copy
+
+Lire `site-profile.md` pour le périmètre éditorial du site, ses rubriques actives et ses sources prioritaires.
 
 Write or edit content that serves a specific reader and goal. This skill owns the actual prose; specialist skills own SEO, evidence, review methodology and factual verification.
 

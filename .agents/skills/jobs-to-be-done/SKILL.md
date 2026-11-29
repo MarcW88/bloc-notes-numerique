@@ -5,7 +5,6 @@ license: MIT
 metadata:
   upstream: https://github.com/wondelai/skills/tree/main/jobs-to-be-done
   upstream_author: Wondel.ai sp. z o.o.
-  adapted_for: bloc-notes-numeriques.fr
 ---
 
 # Jobs to Be Done — adaptation éditoriale
@@ -20,7 +19,7 @@ Utiliser la structure :
 
 > Quand [circonstances], je veux [progrès], afin de [résultat recherché].
 
-Le job principal doit pouvoir être formulé sans mentionner « bloc-notes numérique », « tablette E Ink », une marque ou un modèle. Si la solution apparaît dans le job, le cadrage est trop produit-centric.
+Le job principal doit pouvoir être formulé sans mentionner une catégorie de produit, une marque ou un modèle. Si la solution apparaît dans le job, le cadrage est trop centré sur le produit.
 
 ## 2. Décrire les circonstances plutôt que les seules caractéristiques du public
 
@@ -58,29 +57,20 @@ Pour chaque usage, distinguer :
 - **Anxiety** : les risques perçus lors du changement ;
 - **Habit** : ce qui rend la solution actuelle facile à conserver.
 
-Le contenu doit traiter les freins autant que les bénéfices. Une page usage crédible explique donc aussi pourquoi quelqu'un pourrait rester avec du papier, un ordinateur, une tablette classique ou son système actuel.
+Le contenu doit traiter les freins autant que les bénéfices. Examiner pourquoi quelqu’un pourrait garder son système actuel ou retenir une option de la section « Alternatives hors thématique » de `site-profile.md`.
 
 ## 5. Identifier la concurrence réelle
 
 Lister tout ce qui peut être « engagé » pour faire le même job :
 
-- cahier papier ;
-- ordinateur portable ;
-- tablette LCD ;
-- liseuse ;
-- smartphone ;
-- impression papier ;
-- combinaison de plusieurs outils ;
-- ne rien changer.
-
-Ne pas limiter la comparaison aux appareils E Ink.
+Consulter la section « Alternatives hors thématique » de `site-profile.md`, examiner les combinaisons de solutions et envisager de garder le système actuel.
 
 ## 6. Séparer Big Hire et Little Hire
 
 - **Big Hire** : la décision d'acheter ou d'adopter une solution.
 - **Little Hire** : la décision répétée de l'utiliser dans la situation réelle.
 
-Une caractéristique peut aider à vendre l'appareil sans améliorer l'usage quotidien. Pour une page `/usages/`, privilégier les critères qui changent le Little Hire : friction d'import, vitesse pour retrouver une note, lisibilité réelle du PDF, simplicité d'export, poids porté tous les jours, etc.
+Une caractéristique peut aider à vendre un produit sans améliorer l’usage quotidien. Pour une page `/usages/`, privilégier les critères qui changent le Little Hire. Consulter la section « Exemples de référence » de `site-profile.md`.
 
 ## 7. Transformer le job en critères de décision
 
