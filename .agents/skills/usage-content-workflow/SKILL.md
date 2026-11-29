@@ -1,8 +1,7 @@
 ---
 name: usage-content-workflow
-description: Workflow unique de production et correction des pages SEO/GEO sous /usages/ de bloc-notes-numeriques.fr. Utiliser après usage-analysis-workflow lorsqu'une page nécessite LIGHT_UPDATE ou DEEP_REWRITE, ou pour produire une nouvelle page centrée sur un job-to-be-done. Ne pas utiliser pour classer des produits, expliquer principalement une technologie ou rédiger une page de marque.
+description: Workflow unique de production et correction des pages SEO/GEO sous /usages/ du site défini dans site-profile.md. Utiliser après usage-analysis-workflow lorsqu'une page nécessite LIGHT_UPDATE ou DEEP_REWRITE, ou pour produire une nouvelle page centrée sur un job-to-be-done. Ne pas utiliser pour classer des produits, expliquer principalement une technologie ou rédiger une page de marque.
 metadata:
-  adapted_for: bloc-notes-numeriques.fr
   orchestration_target: ">=80% existing skills"
 ---
 
@@ -163,7 +162,7 @@ Pour les capacités produit ou logiciel susceptibles d'évoluer, privilégier de
 
 Déterminer les familles de solutions **après** le JTBD et les critères.
 
-Une famille peut être, lorsque le sujet le justifie : appareil minimaliste, plateforme ouverte, grand écran PDF, couleur, liseuse avec stylet, tablette LCD, papier ou workflow hybride.
+Choisir les familles pertinentes pour le sujet à partir de la section « Exemples de référence » de `site-profile.md` et de la section « Alternatives hors thématique » de `site-profile.md`.
 
 Ne jamais imposer les mêmes familles à toutes les pages.
 
@@ -263,7 +262,7 @@ Le contrôle final doit notamment confirmer :
 
 ## Vers `guide-content-workflow`
 
-Utiliser lorsqu'une sous-question mérite une explication autonome : fonctionnement E Ink, OCR, export, synchronisation, taille d'écran, prix, latence, annotation PDF procédurale, etc.
+Utiliser lorsqu'une sous-question mérite une explication autonome. Consulter la section « Exemples de référence » de `site-profile.md` pour les sous-questions propres au site.
 
 ## Vers `comparison-content-workflow`
 
@@ -308,7 +307,7 @@ Arrêter ou renvoyer vers l'analyse si :
 - la page repose surtout sur une catégorie démographique ;
 - des motivations hypothétiques sont traitées comme des faits ;
 - les critères viennent des produits plutôt que des frictions ;
-- aucune alternative hors E Ink n'est considérée alors qu'elle est plausible ;
+- aucune alternative de la section « Alternatives hors thématique » de `site-profile.md` n’est considérée alors qu’elle est plausible ;
 - un ranking produit apparaît ;
 - les contre-indications disparaissent sans justification ;
 - la page devient substantiellement identique à un guide ou comparatif proche ;

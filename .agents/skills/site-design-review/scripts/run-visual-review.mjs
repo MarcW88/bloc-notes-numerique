@@ -2,117 +2,22 @@
 
 import { chromium } from '@playwright/test';
 import { spawn } from 'node:child_process';
-import { mkdir, rm, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-
-const BRAND_ROUTES = [
-  '/marques/',
-  '/marques/remarkable/',
-  '/marques/remarkable/remarkable-paper-pro/',
-  '/marques/remarkable/remarkable-paper-pro-avis/',
-  '/marques/remarkable/remarkable-2/',
-  '/marques/remarkable/remarkable-2-avis/',
-  '/marques/remarkable/abonnement-connect/',
-  '/marques/remarkable/accessoires/',
-  '/marques/remarkable/alternatives/',
-  '/marques/boox/',
-  '/marques/boox/boox-note-air/',
-  '/marques/boox/boox-tab-ultra/',
-  '/marques/boox/avis/',
-  '/marques/boox/accessoires/',
-  '/marques/boox/alternatives/',
-  '/marques/kindle-scribe/',
-  '/marques/kobo-elipsa/',
-  '/marques/supernote/'
-];
-
-const COMPARISON_ROUTES = [
-  '/comparatifs/',
-  '/comparatifs/meilleur-bloc-notes-numerique/',
-  '/comparatifs/tablette-e-ink/',
-  '/comparatifs/bloc-notes-numerique-professionnel/',
-  '/comparatifs/bloc-notes-numerique-etudiant/',
-  '/comparatifs/bloc-notes-numerique-couleur/',
-  '/comparatifs/bloc-notes-numerique-a4/',
-  '/comparatifs/bloc-notes-numerique-sans-abonnement/',
-  '/comparatifs/bloc-notes-numerique-pas-cher/',
-  '/comparatifs/kindle-scribe-vs-remarkable/',
-  '/comparatifs/kindle-scribe-vs-kobo-elipsa/',
-  '/comparatifs/remarkable-vs-boox/',
-  '/comparatifs/remarkable-vs-supernote/',
-  '/comparatifs/boox-vs-supernote/',
-  '/comparatifs/kobo-elipsa-vs-remarkable/'
-];
-
-const USAGE_ROUTES = [
-  '/usages/',
-  '/usages/prise-de-notes-professionnelle/',
-  '/usages/prise-de-notes-etudiant/',
-  '/usages/prise-de-notes-reunion/',
-  '/usages/lecture-et-prise-de-notes/',
-  '/usages/dessin/',
-  '/usages/remplacer-cahiers-papier/'
-];
-
-const GUIDE_ROUTES = [
-  '/guides/',
-  '/guides/choisir-bloc-notes-numerique/',
-  '/guides/liseuse-ou-bloc-notes-numerique/',
-  '/guides/tablette-classique-ou-tablette-e-ink/',
-  '/guides/taille-ecran-bloc-notes-numerique/',
-  '/guides/bloc-notes-numerique-couleur-ou-noir-et-blanc/',
-  '/guides/bloc-notes-numerique-avec-ou-sans-abonnement/',
-  '/guides/prix-bloc-notes-numerique/',
-  '/guides/tablette-e-ink/',
-  '/guides/encre-electronique-fonctionnement/',
-  '/guides/latence-ecriture/',
-  '/guides/ocr-manuscrit/',
-  '/guides/autonomie-tablette-e-ink/',
-  '/guides/formats-fichiers-compatibles/',
-  '/guides/exporter-notes/',
-  '/guides/synchroniser-notes-cloud/',
-  '/guides/bloc-notes-numerique-google-drive/',
-  '/guides/bloc-notes-numerique-onedrive/',
-  '/guides/bloc-notes-numerique-dropbox/',
-  '/guides/ecosysteme-ouvert-ou-ferme/',
-  '/guides/annoter-pdf-tablette-e-ink/',
-  '/guides/convertir-notes-manuscrites-en-texte/',
-  '/guides/organiser-notes-numeriques/',
-  '/guides/transfert-notes-vers-ordinateur/',
-  '/guides/imprimer-notes-numeriques/'
-];
-
-const DEAL_ROUTES = [
-  '/bons-plans/',
-  '/bons-plans/bloc-notes-numerique/',
-  '/bons-plans/remarkable/',
-  '/bons-plans/kindle-scribe/',
-  '/bons-plans/kobo-elipsa/',
-  '/bons-plans/boox/',
-  '/bons-plans/bloc-notes-numerique-occasion/',
-  '/bons-plans/black-friday/'
-];
-
-const SCOPES = {
-  brands: BRAND_ROUTES,
-  comparisons: COMPARISON_ROUTES,
-  usages: USAGE_ROUTES,
-  guides: GUIDE_ROUTES,
-  deals: DEAL_ROUTES
-};
 
 const VIEWPORTS = [
   { name: 'desktop', width: 1440, height: 1000 },
   { name: 'mobile', width: 390, height: 844 }
 ];
 
-function parseArgs(argv) {
+async function parseArgs(argv) {
   const options = {
-    baseUrl: '',
+    baseUrl: process.env.SITE_BASE_URL ?? '',
     output: '.artifacts/design-review',
     port: 4173,
     routes: [],
-    scope: ''
+    scope: '',
+    scopesFile: ''
   };
 
   for (let index = 0; index < argv.length; index += 1) {
@@ -123,15 +28,24 @@ function parseArgs(argv) {
     else if (value === '--port') options.port = Number(next), index += 1;
     else if (value === '--route') options.routes.push(next), index += 1;
     else if (value === '--scope') options.scope = next, index += 1;
+    else if (value === '--scopes-file') options.scopesFile = next, index += 1;
     else if (value === '--help') options.help = true;
     else throw new Error(`Option inconnue : ${value}`);
   }
 
-  if (options.scope && !SCOPES[options.scope]) {
-    throw new Error(`Scope inconnu : ${options.scope}. Scopes disponibles : ${Object.keys(SCOPES).join(', ')}`);
+  if (options.help) return options;
+  if (options.scope && !options.routes.length) {
+    const configuredScopes = options.scopesFile
+      ? await readFile(options.scopesFile, 'utf8')
+      : process.env.VISUAL_REVIEW_SCOPES ?? '{}';
+    const scopes = JSON.parse(configuredScopes);
+    const routes = Object.hasOwn(scopes, options.scope) ? scopes[options.scope] : null;
+    if (!Array.isArray(routes) || !routes.length || routes.some(route => typeof route !== 'string' || !route.startsWith('/'))) {
+      throw new Error(`Routes absentes ou invalides pour le scope ${options.scope}. Configurer --scopes-file ou VISUAL_REVIEW_SCOPES.`);
+    }
+    options.routes = routes;
   }
-  if (!options.routes.length && options.scope) options.routes = SCOPES[options.scope];
-  if (!options.routes.length) options.routes = ['/marques/'];
+  if (!options.routes.length) options.routes = ['/'];
   return options;
 }
 
@@ -150,9 +64,9 @@ async function waitForServer(url) {
   throw new Error(`Le serveur local ne répond pas : ${url}`);
 }
 
-const options = parseArgs(process.argv.slice(2));
+const options = await parseArgs(process.argv.slice(2));
 if (options.help) {
-  console.log('Usage: run-visual-review.mjs [--scope brands|comparisons|usages|guides|deals] [--route /chemin/] [--base-url URL] [--output dossier] [--port 4173]');
+  console.log('Usage: run-visual-review.mjs [--scope nom] [--scopes-file chemin] [--route /chemin/] [--base-url URL] [--output dossier] [--port 4173]');
   process.exit(0);
 }
 

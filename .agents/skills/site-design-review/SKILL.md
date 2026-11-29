@@ -1,6 +1,6 @@
 ---
 name: site-design-review
-description: Auditer le design et l’implémentation frontend de bloc-notes-numeriques.fr afin de détecter les interfaces génériques ou manifestement générées par IA, les défauts UX, les problèmes de confiance éditoriale, d’accessibilité et de cohérence. Utiliser pour les audits de pages, composants, captures, previews et pull requests frontend. Ne pas utiliser pour les contenus SEO seuls ou le backend sans interface.
+description: Auditer le design et l’implémentation frontend du site défini dans site-profile.md afin de détecter les interfaces génériques ou manifestement générées par IA, les défauts UX, les problèmes de confiance éditoriale, d’accessibilité et de cohérence. Utiliser pour les audits de pages, composants, captures, previews et pull requests frontend. Ne pas utiliser pour les contenus SEO seuls ou le backend sans interface.
 ---
 
 # Audit design du site
@@ -42,7 +42,7 @@ Si Chromium ne peut pas être installé ou lancé, ne pas présenter la revue co
 
 ### Identité
 
-- La page évoque-t-elle un média éditorial consacré au papier numérique ?
+- La page évoque-t-elle un média éditorial consacré à la thématique décrite dans `site-profile.md` ?
 - Possède-t-elle une direction reconnaissable sans copier une marque ?
 - La composition est-elle intentionnelle ou ressemble-t-elle à un assemblage de composants standards ?
 

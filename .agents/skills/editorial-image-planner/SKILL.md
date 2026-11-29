@@ -1,9 +1,8 @@
 ---
 name: editorial-image-planner
-description: Décide si une page de bloc-notes-numeriques.fr a réellement besoin d'une image éditoriale générée, puis crée une requête compatible avec l'automatisation BFL. À utiliser après la rédaction et avant la publication.
+description: Décide si une page du site défini dans site-profile.md a réellement besoin d'une image éditoriale générée, puis crée une requête compatible avec l'automatisation BFL. À utiliser après la rédaction et avant la publication.
 license: MIT
 metadata:
-  adapted_for: bloc-notes-numeriques.fr
   generator: Black Forest Labs FLUX API
   default_model: FLUX.2 Pro Preview
 ---
@@ -55,7 +54,7 @@ Dans ces cas, conserver éventuellement la requête avec `status: BLOCKED` afin 
 Privilégier les scènes génériques, plausibles et éditoriales :
 
 - prise de notes pendant une réunion ;
-- étudiant utilisant un appareil E Ink générique dans un contexte de cours ;
+- une scène d’usage pertinente choisie dans la section « Exemples de référence » de `site-profile.md` ;
 - lecture et annotation de documents sans interface ou marque identifiable ;
 - bureau, bibliothèque, déplacement, travail nomade ;
 - geste d'écriture ou contexte d'organisation documentaire.

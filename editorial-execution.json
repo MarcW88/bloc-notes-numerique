@@ -1,0 +1,90 @@
+{
+  "guide": {
+    "active": true,
+    "paths": [
+      "guides/*.html"
+    ],
+    "source_paths": [
+      "guides/*.html",
+      ".content/guides/**"
+    ],
+    "render_command": "python apply_product_cards.py guides && python apply_section_indexation.py guides && python apply_inline_affiliate_links.py"
+  },
+  "usage": {
+    "active": true,
+    "paths": [
+      "usages/*.html"
+    ],
+    "source_paths": [
+      "usages/*.html",
+      ".content/usages/**"
+    ],
+    "render_command": "python apply_product_cards.py usages && python apply_section_indexation.py usages && python apply_inline_affiliate_links.py"
+  },
+  "comparison": {
+    "active": true,
+    "paths": [
+      "comparatifs/*.html"
+    ],
+    "source_paths": [
+      "comparatifs/*.html",
+      ".content/comparisons/**"
+    ],
+    "render_command": "python apply_product_cards.py comparisons && python apply_comparison_indexation.py && python apply_inline_affiliate_links.py"
+  },
+  "brand": {
+    "active": true,
+    "paths": [
+      "marques/*.html"
+    ],
+    "source_paths": [
+      "marques/*.html",
+      ".content/brands/**"
+    ],
+    "render_command": "python apply_inline_affiliate_links.py"
+  },
+  "deal": {
+    "active": true,
+    "paths": [
+      "bons-plans/*.html"
+    ],
+    "source_paths": [
+      "bons-plans/*.html",
+      ".content/deals/**"
+    ],
+    "render_command": "python apply_section_indexation.py deals && python apply_inline_affiliate_links.py"
+  },
+  "trust": {
+    "active": true,
+    "paths": [
+      "comment-nous-comparons/index.html",
+      "contact/index.html",
+      "mentions-legales/index.html",
+      "methode-de-test/index.html",
+      "transparence-affiliation/index.html"
+    ],
+    "source_paths": [
+      "comment-nous-comparons/index.html",
+      "contact/index.html",
+      "mentions-legales/index.html",
+      "methode-de-test/index.html",
+      "transparence-affiliation/index.html",
+      ".content/trust/**"
+    ],
+    "render_command": "python apply_inline_affiliate_links.py"
+  },
+  "ignored_paths": [
+    "a-propos/index.html",
+    "accessoires/boox/index.html",
+    "accessoires/claviers/index.html",
+    "accessoires/housses-etuis/index.html",
+    "accessoires/index.html",
+    "accessoires/kindle-scribe/index.html",
+    "accessoires/pointes-stylet/index.html",
+    "accessoires/protections-ecran/index.html",
+    "accessoires/remarkable/index.html",
+    "accessoires/stylets/index.html",
+    "boutique/index.html",
+    "index.html"
+  ]
+}

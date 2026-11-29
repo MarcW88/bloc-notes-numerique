@@ -4,10 +4,11 @@ description: "Audit existing content to decide what to keep, update, merge, redi
 category: seo-foundation
 metadata:
   upstream: https://github.com/rampstackco/claude-skills/tree/main/skills/seo-content-audit
-  vendored_for: bloc-notes-numeriques.fr
 ---
 
 # SEO Content Audit
+
+Lire `site-profile.md` pour le périmètre éditorial du site, ses rubriques actives et ses sources prioritaires.
 
 Use this skill to evaluate existing content before deciding to rewrite it. The goal is not to maximize changes; it is to preserve value and choose the smallest action that solves the problem.
 
@@ -21,7 +22,7 @@ Every audited page maps first to one of these upstream actions:
 - `REDIRECT` — page has no future as a standalone URL but equity/intent should move elsewhere.
 - `DELETE` — no meaningful demand, value or assets worth preserving.
 
-For bloc-notes-numeriques.fr, destructive actions are recommendations only unless the user explicitly asks to implement them.
+Destructive actions are recommendations only unless the user explicitly asks to implement them.
 
 ## Evidence to consider
 

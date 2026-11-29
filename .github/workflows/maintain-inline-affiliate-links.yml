@@ -44,6 +44,13 @@ jobs:
       - name: Validate inline affiliate placements
         run: python validate_inline_affiliate_links.py
 
+      - uses: actions/checkout@v5
+        with:
+          repository: MarcW88/site-agents
+          ref: refs/tags/v1.1.0
+          path: .site-agents-checker
+          persist-credentials: false
+
       - name: Commit generated inline affiliate placements
         shell: bash
         run: |
@@ -53,4 +60,8 @@ jobs:
           git add marques bons-plans
           git commit -m "affiliate: maintain tracked Amazon CTAs"
           git pull --rebase origin main
+          if git diff --quiet FETCH_HEAD HEAD -- marques bons-plans; then exit 0; fi
+          python3 .site-agents-checker/scripts/check-execution.py \
+            --post-merge --base "$(git rev-parse FETCH_HEAD)" \
+            --config editorial-execution.json --summary "$GITHUB_STEP_SUMMARY"
           git push origin HEAD:main

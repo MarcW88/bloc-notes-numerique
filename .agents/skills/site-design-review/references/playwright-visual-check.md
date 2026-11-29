@@ -13,7 +13,7 @@ La seconde commande télécharge la version de Chromium attendue par la version 
 
 ## Audits par catégorie
 
-Les scopes disponibles sont :
+Le site fournit les routes par scope dans un objet JSON via `VISUAL_REVIEW_SCOPES` ou `--scopes-file`. Pour choisir les routes représentatives, consulter la section « Exemples de référence » de `site-profile.md`. Les scopes disponibles sont :
 
 ```bash
 npm run visual:brands
@@ -39,14 +39,14 @@ Pour limiter le contrôle à une ou plusieurs pages :
 
 ```bash
 node .agents/skills/site-design-review/scripts/run-visual-review.mjs \
-  --route /guides/choisir-bloc-notes-numerique/ \
-  --route /bons-plans/black-friday/
+  --route /chemin-guide/ \
+  --route /chemin-offre/
 ```
 
 Options utiles :
 
 - `--scope brands|comparisons|usages|guides|deals` contrôle toute une catégorie ;
-- `--base-url https://example.com` contrôle un déploiement existant sans lancer le serveur local ;
+- `--base-url "$SITE_BASE_URL"` (ou la variable `SITE_BASE_URL`) contrôle un déploiement existant sans lancer le serveur local ;
 - `--output chemin` change le dossier des captures ;
 - `--port 4173` change le port du serveur local.
 

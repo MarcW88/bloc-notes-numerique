@@ -1,8 +1,7 @@
 ---
 name: guide-content-workflow
-description: Workflow unique de production et correction des guides SEO/GEO sous /guides/ de bloc-notes-numeriques.fr. Utiliser après guide-analysis-workflow lorsqu'une page existante nécessite LIGHT_UPDATE ou DEEP_REWRITE, ou pour créer un nouveau guide. Orchestre majoritairement des skills GitHub existants pour intention, recherche, preuves, brief, rédaction et QA.
+description: Workflow unique de production et correction des guides SEO/GEO sous /guides/ du site défini dans site-profile.md. Utiliser après guide-analysis-workflow lorsqu'une page existante nécessite LIGHT_UPDATE ou DEEP_REWRITE, ou pour créer un nouveau guide. Orchestre majoritairement des skills GitHub existants pour intention, recherche, preuves, brief, rédaction et QA.
 metadata:
-  adapted_for: bloc-notes-numeriques.fr
   orchestration_target: ">=80% existing GitHub skills"
   custom_scope: "guide routing + category boundaries + source-of-truth integration"
 ---
@@ -289,7 +288,7 @@ Dans `.content/reviews/<slug>.md`, consigner au minimum les passes réellement e
 
 ## Vers `usage-content-workflow`
 
-Lorsque la vraie question porte sur un contexte complet : étudiant, professionnel, réunion, dessin, remplacement du papier, lecture + notes, etc.
+Lorsque la vraie question porte sur un contexte complet, consulter les situations d’usage données dans la section « Exemples de référence » de `site-profile.md`.
 
 ## Vers `comparison-content-workflow`
 
