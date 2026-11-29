@@ -1,22 +1,13 @@
+# Régénère depuis les générateurs Python, qui sont périmés : écrase le HTML actuel. Ne pas lancer sur des pages existantes.
 name: Regenerate and quality-check guide cluster
 
 on:
-  push:
-    branches:
-      - main
-      - raise-guide-quality
-    paths:
-      - '_generate.py'
-      - 'guide_content_extra.py'
-      - 'guide_content_quality_choice.py'
-      - 'guide_content_quality_tech.py'
-      - 'guide_content_quality_cloud.py'
-      - 'guide_content_quality_workflows.py'
-      - 'guide_content_bespoke.py'
-      - 'validate_guide_quality.py'
-      - '.github/workflows/regenerate-guides.yml'
-      - '.content/briefs/**'
   workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'Saisir REGENERATE pour confirmer la régénération'
+        required: true
+        type: string
 
 permissions:
   contents: write
@@ -25,6 +16,14 @@ jobs:
   regenerate-guides:
     runs-on: ubuntu-latest
     steps:
+      - name: Require explicit regeneration confirmation
+        env:
+          CONFIRM: ${{ inputs.confirm }}
+        run: |
+          if [[ "$CONFIRM" != "REGENERATE" ]]; then
+            echo 'Confirmation requise : REGENERATE.' >&2
+            exit 1
+          fi
       - name: Checkout current branch
         uses: actions/checkout@v4
         with:
