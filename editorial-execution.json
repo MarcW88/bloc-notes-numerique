@@ -6,7 +6,7 @@
     ],
     "source_paths": [
       "guides/*.html",
-      ".content/guides/**"
+      ".content/guides/*.json"
     ],
     "render_command": "python apply_product_cards.py guides && python apply_section_indexation.py guides && python apply_inline_affiliate_links.py",
     "source_of_truth": "html",
