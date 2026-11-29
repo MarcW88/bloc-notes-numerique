@@ -1,19 +1,13 @@
+# Régénère depuis les générateurs Python, qui sont périmés : écrase le HTML actuel. Ne pas lancer sur des pages existantes.
 name: Regenerate deal pages
 
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - main
-      - add-deal-content-workflow
-    paths:
-      - '.content/deals/**'
-      - '.agents/skills/deal-content-workflow/**'
-      - 'deal_content.py'
-      - 'apply_deal_content.py'
-      - 'validate_deal_workflow.py'
-      - 'deal-workflow.config.yaml'
-      - '.github/workflows/regenerate-deals.yml'
+    inputs:
+      confirm:
+        description: 'Saisir REGENERATE pour confirmer la régénération'
+        required: true
+        type: string
 
 permissions:
   contents: write
@@ -22,6 +16,14 @@ jobs:
   regenerate:
     runs-on: ubuntu-latest
     steps:
+      - name: Require explicit regeneration confirmation
+        env:
+          CONFIRM: ${{ inputs.confirm }}
+        run: |
+          if [[ "$CONFIRM" != "REGENERATE" ]]; then
+            echo 'Confirmation requise : REGENERATE.' >&2
+            exit 1
+          fi
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.ref_name }}

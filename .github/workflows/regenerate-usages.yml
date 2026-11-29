@@ -1,20 +1,13 @@
+# Régénère depuis les générateurs Python, qui sont périmés : écrase le HTML actuel. Ne pas lancer sur des pages existantes.
 name: Regenerate usage cluster
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'usage_bespoke_output.py'
-      - 'apply_usage_content.py'
-      - 'usage_presentation_patch.py'
-      - 'usage_content.py'
-      - 'usage-workflow.config.yaml'
-      - 'validate_usage_workflow.py'
-      - '.agents/skills/usage-analysis-workflow/**'
-      - '.agents/skills/usage-content-workflow/**'
-      - '.github/workflows/regenerate-usages.yml'
-      - '_generate.py'
   workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'Saisir REGENERATE pour confirmer la régénération'
+        required: true
+        type: string
 
 permissions:
   contents: write
@@ -23,6 +16,14 @@ jobs:
   apply-and-validate:
     runs-on: ubuntu-latest
     steps:
+      - name: Require explicit regeneration confirmation
+        env:
+          CONFIRM: ${{ inputs.confirm }}
+        run: |
+          if [[ "$CONFIRM" != "REGENERATE" ]]; then
+            echo 'Confirmation requise : REGENERATE.' >&2
+            exit 1
+          fi
       - name: Checkout
         uses: actions/checkout@v4
 

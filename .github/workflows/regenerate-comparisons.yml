@@ -1,39 +1,13 @@
+# Régénère depuis les générateurs Python, qui sont périmés : écrase le HTML actuel. Ne pas lancer sur des pages existantes.
 name: Regenerate comparison cluster
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "comparison_products.py"
-      - "comparison_pages.py"
-      - "comparison_bespoke_output.py"
-      - "comparison_bespoke_priority_20260909.py"
-      - "comparison_bespoke_remaining_20260909.py"
-      - "comparison_content.py"
-      - "comparison_publication.py"
-      - "apply_comparison_content.py"
-      - "apply_comparison_indexation.py"
-      - "generate_comparison_metadata.py"
-      - "validate_comparisons.py"
-      - ".agents/skills/comparison-content-workflow/**"
-      - ".agents/skills/comparison-analysis-workflow/**"
-      - ".agents/skills/seo-keyword/**"
-      - ".agents/skills/seo-content-audit/**"
-      - ".agents/skills/seo-onpage/**"
-      - ".agents/skills/content-brief-authoring/**"
-      - ".agents/skills/content-and-copy/**"
-      - ".agents/skills/jobs-to-be-done/**"
-      - ".agents/skills/evidence-based-reviews/**"
-      - ".agents/skills/fact-check/**"
-      - ".agents/skills/affiliate-value/**"
-      - ".agents/skills/humanizer/**"
-      - ".agents/skills/general-writing/**"
-      - ".agents/skills/anti-ai-slop/**"
-      - ".agents/skills/editorial-qa/**"
-      - ".agents/skills/seo-technical/**"
-      - "comparison-workflow.config.yaml"
-      - ".github/workflows/regenerate-comparisons.yml"
-      - "_generate.py"
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'Saisir REGENERATE pour confirmer la régénération'
+        required: true
+        type: string
 
 permissions:
   contents: write
@@ -42,6 +16,14 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - name: Require explicit regeneration confirmation
+        env:
+          CONFIRM: ${{ inputs.confirm }}
+        run: |
+          if [[ "$CONFIRM" != "REGENERATE" ]]; then
+            echo 'Confirmation requise : REGENERATE.' >&2
+            exit 1
+          fi
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:

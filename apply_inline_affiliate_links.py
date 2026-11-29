@@ -23,7 +23,7 @@ STYLE_TAG = '<link rel="stylesheet" href="/assets/product-cards.css">'
 INLINE_STYLE_TAG = '<link rel="stylesheet" href="/assets/inline-affiliate.css">'
 SCRIPT_TAG = '<script src="/assets/product-affiliate.js" defer></script>'
 GENERATED_RE = re.compile(
-    r"\n?<!-- INLINE_AFFILIATE:[^>]+:START -->.*?<!-- INLINE_AFFILIATE:[^>]+:END -->\n?",
+    r"\n?<!-- INLINE_AFFILIATE:[^>]+:START -->.*?<!-- INLINE_AFFILIATE:[^>]+:END -->",
     re.S,
 )
 ROW_RE = re.compile(r"<tr\b[^>]*>.*?</tr>", re.S | re.I)
@@ -139,7 +139,7 @@ def add_row_ctas(page_html: str, configs: dict[str, dict], products: dict[str, d
 def process_page(path: Path, configs: dict[str, dict], products: dict[str, dict], affiliate: dict) -> tuple[bool, int]:
     page_path = path.relative_to(ROOT).as_posix()
     original = path.read_text(encoding="utf-8")
-    page_html = GENERATED_RE.sub("\n", original)
+    page_html = GENERATED_RE.sub("", original)
 
     subject_products = {
         product_id
