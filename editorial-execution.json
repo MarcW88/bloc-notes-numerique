@@ -6,9 +6,13 @@
     ],
     "source_paths": [
       "guides/*.html",
-      ".content/guides/**"
+      ".content/guides/*.json"
     ],
-    "render_command": "python apply_product_cards.py guides && python apply_section_indexation.py guides && python apply_inline_affiliate_links.py"
+    "render_command": "python apply_product_cards.py guides && python apply_section_indexation.py guides && python apply_inline_affiliate_links.py",
+    "source_of_truth": "html",
+    "config": null,
+    "data_dir": ".content/guides",
+    "validate_command": "python validate_guide_quality.py"
   },
   "usage": {
     "active": true,
@@ -19,7 +23,11 @@
       "usages/*.html",
       ".content/usages/**"
     ],
-    "render_command": "python apply_product_cards.py usages && python apply_section_indexation.py usages && python apply_inline_affiliate_links.py"
+    "render_command": "python apply_product_cards.py usages && python apply_section_indexation.py usages && python apply_inline_affiliate_links.py",
+    "source_of_truth": "html",
+    "config": "usage-workflow.config.yaml",
+    "data_dir": ".content/usages",
+    "validate_command": "python validate_usage_workflow.py"
   },
   "comparison": {
     "active": true,
@@ -30,7 +38,11 @@
       "comparatifs/*.html",
       ".content/comparisons/**"
     ],
-    "render_command": "python apply_product_cards.py comparisons && python apply_comparison_indexation.py && python apply_inline_affiliate_links.py"
+    "render_command": "python apply_product_cards.py comparisons && python apply_comparison_indexation.py && python apply_inline_affiliate_links.py",
+    "source_of_truth": "html",
+    "config": "comparison-workflow.config.yaml",
+    "data_dir": ".content/comparisons",
+    "validate_command": "python validate_comparisons.py"
   },
   "brand": {
     "active": true,
@@ -41,7 +53,11 @@
       "marques/*.html",
       ".content/brands/**"
     ],
-    "render_command": "python apply_inline_affiliate_links.py"
+    "render_command": "python apply_inline_affiliate_links.py",
+    "source_of_truth": "html",
+    "config": "brand-workflow.config.yaml",
+    "data_dir": ".content/brands",
+    "validate_command": "python validate_brands.py"
   },
   "deal": {
     "active": true,
@@ -52,7 +68,11 @@
       "bons-plans/*.html",
       ".content/deals/**"
     ],
-    "render_command": "python apply_section_indexation.py deals && python apply_inline_affiliate_links.py"
+    "render_command": "python apply_section_indexation.py deals && python apply_inline_affiliate_links.py",
+    "source_of_truth": "html",
+    "config": "deal-workflow.config.yaml",
+    "data_dir": ".content/deals",
+    "validate_command": "python validate_deal_workflow.py"
   },
   "trust": {
     "active": true,
@@ -71,7 +91,11 @@
       "transparence-affiliation/index.html",
       ".content/trust/**"
     ],
-    "render_command": "python apply_inline_affiliate_links.py"
+    "render_command": "python apply_inline_affiliate_links.py",
+    "source_of_truth": "html",
+    "config": "trust-workflow.config.yaml",
+    "data_dir": ".content/trust",
+    "validate_command": "python validate_trust_workflow.py"
   },
   "ignored_paths": [
     "a-propos/index.html",
