@@ -1,6 +1,6 @@
 {
   "url": "/marques/boox/boox-note-air/",
-  "title": "BOOX Note Air — La famille et le Note Air5 C actuel",
+  "title": "BOOX Note Air5 C — Différences avec le 4 C et limites",
   "page_type": "PRODUCT",
   "brand": "boox",
   "verified_at": "9 septembre 2026",
@@ -8,7 +8,7 @@
     "Note Air5 C : ce qui reste stable et ce qui change",
     "Android 15 et EinkWise : la souplesse reste le cœur du produit",
     "Le clavier change davantage le rôle du Note Air que la couleur",
-    "Ce que la fiche officielle ne permet pas de promettre",
+    "Les limites du Note Air5 C à vérifier avant l’achat",
     "Quand choisir Note Air5 C plutôt qu’une autre famille BOOX ?",
     "Sources consultées"
   ],
@@ -24,11 +24,13 @@
   ],
   "source_urls": [
     "https://shop.boox.com/products/noteair5c",
-    "https://shop.boox.com/products/noteair4c"
+    "https://shop.boox.com/products/noteair4c",
+    "https://shop.boox.com/products/noteair6c"
   ],
   "official_sources": [
     "https://shop.boox.com/products/noteair5c",
-    "https://shop.boox.com/products/noteair4c"
+    "https://shop.boox.com/products/noteair4c",
+    "https://shop.boox.com/products/noteair6c"
   ],
   "independent_sources": [],
   "robots": "index,follow",
