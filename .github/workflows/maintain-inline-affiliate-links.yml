@@ -47,7 +47,7 @@ jobs:
       - uses: actions/checkout@v5
         with:
           repository: MarcW88/site-agents
-          ref: refs/tags/v1.3.0
+          ref: refs/tags/v1.4.0
           path: .site-agents-checker
           persist-credentials: false
 
