@@ -1,0 +1,131 @@
+{
+  "workflow": "brand-content-workflow",
+  "type": "PRODUCT",
+  "context": {
+    "refresh": true
+  },
+  "steps": [
+    {
+      "name": "audit",
+      "status": "OK",
+      "checked": "Intention produit, limites visibles, machine, versions et distinction du hub BOOX.",
+      "corrected": "LIGHT_UPDATE : limites concrètes et position du 5 C dans la gamme.",
+      "evidence": ".content/reviews/brand-analysis-boox-note-air-2026-11-30.md"
+    },
+    {
+      "name": "intention",
+      "status": "OK",
+      "checked": "Aider à décider si le 5 C convient et situer son intérêt face au 4 C.",
+      "corrected": "Maintient le 5 C comme sujet de la fiche sans le présenter comme dernier modèle.",
+      "evidence": "H1, tableau Air4 C / Air5 C, hub BOOX."
+    },
+    {
+      "name": "content-refresh",
+      "status": "OK",
+      "checked": "Périmètre des corrections et valeur documentaire existante.",
+      "corrected": "Conserve le plan et le tableau ; resserre la retouche sur l’introduction et les limites.",
+      "evidence": "CONTENT_HANDOFF."
+    },
+    {
+      "name": "evidence-register",
+      "status": "OK",
+      "checked": "Fiche 5 C, clavier fabricant et annonce 6 C.",
+      "corrected": "Documente 150/300 ppp, clavier hors coffret standard et succession du 5 C.",
+      "evidence": "Registre de preuves dans l’audit."
+    },
+    {
+      "name": "evidence-based-reviews",
+      "status": "OK",
+      "checked": "Sépare spécifications, conséquence d’achat et ressenti.",
+      "corrected": "Écarte les jugements non étayés sur la saturation et toute estimation d’autonomie.",
+      "evidence": "Spécifications BOOX et inconnues de l’audit."
+    },
+    {
+      "name": "affiliate-value",
+      "status": "OK",
+      "checked": "Utilité de la fiche sans lien marchand.",
+      "corrected": "Ajoute deux critères d’achat : petits détails couleur et composition du coffret.",
+      "evidence": "Section limites et fiche fabricant."
+    },
+    {
+      "name": "justified-plan",
+      "status": "OK",
+      "checked": "Placement des informations dans la structure actuelle.",
+      "corrected": "Utilise l’ouverture pour la génération et la section limites pour les contraintes.",
+      "evidence": "H2 et identifiant limites existants."
+    },
+    {
+      "name": "writing",
+      "status": "OK",
+      "checked": "Introduction, section limites et sources existantes.",
+      "corrected": "Ajoute les contraintes couleur et clavier, situe le 5 C, date la vérification ciblée.",
+      "evidence": "HTML de la fiche, section limites."
+    },
+    {
+      "name": "fact-check",
+      "status": "OK",
+      "checked": "Densité annoncée, coffret standard, ordre des générations.",
+      "corrected": "Distingue conséquence de la résolution et mesure d’usage ; aucun prix ni stock ajouté.",
+      "evidence": "Registre de preuves et liens BOOX."
+    },
+    {
+      "name": "humanizer",
+      "status": "OK",
+      "checked": "Phrase d’application de la densité couleur.",
+      "corrected": "Ancre la limite dans la lecture des petites légendes d’un PDF.",
+      "evidence": "Premier point sous #limites."
+    },
+    {
+      "name": "general-writing",
+      "status": "OK",
+      "checked": "Clarté et répétitions du passage sur le clavier.",
+      "corrected": "Raccourcit la consigne et distingue le coffret standard du lot du vendeur.",
+      "evidence": "Deuxième point sous #limites."
+    },
+    {
+      "name": "anti-ai-slop",
+      "status": "OK",
+      "checked": "Réserves génériques et promesses non mesurées.",
+      "corrected": "Rend explicites les inconnues sur batterie, application et frappe.",
+      "evidence": "Troisième point sous #limites."
+    },
+    {
+      "name": "internal-linking-audit",
+      "status": "OK",
+      "checked": "Existence des destinations du hub, de l’avis de marque et des accessoires.",
+      "corrected": "Conserve les liens internes qui répondent aux questions suivantes.",
+      "evidence": "Trois chemins sous marques/boox/ présents dans le dépôt."
+    },
+    {
+      "name": "seo",
+      "status": "OK",
+      "checked": "Title, H1, canonical et robots sur la page produit.",
+      "corrected": "Retire actuel du title et du H1 ; garde la même URL et la directive index,follow.",
+      "evidence": "En-tête HTML et H1."
+    },
+    {
+      "name": "editorial-qa",
+      "status": "OK",
+      "checked": "Périmètre, cohérence des limites, sources et absence d’essai revendiqué.",
+      "corrected": "Retouches limitées à la position de gamme et aux contraintes de choix.",
+      "evidence": "Audit et HTML."
+    },
+    {
+      "name": "render",
+      "status": "OK",
+      "checked": "render_command de la rubrique Marques.",
+      "corrected": "Aucun CTA ni autre HTML modifié par le post-traitement.",
+      "evidence": "Inline affiliate pass: 20 CTA(s) across 0 changed page(s)."
+    },
+    {
+      "name": "PUBLISH_REVIEW",
+      "status": "OK",
+      "checked": "HTML rendu, validateur Marques, preuves, pages sœurs et robots.",
+      "corrected": "Limites sourcées et indexation inchangée ; prêt pour validation humaine.",
+      "evidence": "PASS: 18 brand pages have no machine-detectable publication blockers.",
+      "result": "PASS — READY_FOR_HUMAN_VALIDATION",
+      "rendered_html": "marques/boox/boox-note-air/index.html",
+      "rendered_sha256": "e1e6c9fe3f76bebbfaa35c6e33b6422598675bab6323bee85cc91dbe94dfa763"
+    }
+  ]
+}
