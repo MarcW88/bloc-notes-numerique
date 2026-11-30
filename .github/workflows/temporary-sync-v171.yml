@@ -1,0 +1,35 @@
+name: Synchronize site agents v1.7.1
+on: pull_request
+permissions:
+  contents: write
+jobs:
+  sync:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'ci/site-agents-v160'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ci/site-agents-v160
+      - name: Run tagged sync and preserve local guidance
+        run: |
+          scratch=$(mktemp -d)
+          git clone --quiet --depth 1 --branch v1.7.1 https://github.com/MarcW88/site-agents.git "$scratch/central"
+          bash "$scratch/central/scripts/sync-agents.sh" v1.7.1
+          python3 - "$scratch/central/templates/AGENTS.md" <<'PY'
+          from pathlib import Path
+          import sys
+          target = Path("AGENTS.md")
+          existing = target.read_text()
+          template = Path(sys.argv[1]).read_text()
+          instruction = next(line for line in template.splitlines() if "arborescence-router/SKILL.md" in line)
+          if instruction not in existing:
+              existing = existing.rstrip() + "\n\n" + instruction + "\n"
+          additions = template[template.index("## Vérifier la PR"):]
+          if additions.strip() not in existing:
+              existing = existing.rstrip() + "\n\n" + additions
+          target.write_text(existing)
+          PY
+          git add .agents agents.lock page-types.json AGENTS.md
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m 'ci: synchronize site agents v1.7.1'
+          git push origin HEAD:refs/heads/ci/site-agents-v160
