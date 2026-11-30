@@ -12,12 +12,12 @@ permissions:
 jobs:
   check-agents:
     if: github.event_name == 'pull_request'
-    uses: MarcW88/site-agents/.github/workflows/check-agents.yml@v1.5.2
+    uses: MarcW88/site-agents/.github/workflows/check-agents.yml@v1.6.0
     with:
-      version: v1.5.2
+      version: v1.6.0
 
   check-execution:
-    uses: MarcW88/site-agents/.github/workflows/check-execution.yml@v1.5.2
+    uses: MarcW88/site-agents/.github/workflows/check-execution.yml@v1.6.0
     with:
-      version: v1.5.2
+      version: v1.6.0
       all_validators: ${{ github.event_name != 'pull_request' }}

@@ -4,6 +4,8 @@ Le HTML commité est la source de vérité. Ne jamais lancer _generate.py, apply
 
 Lire site-profile.md avant toute tâche éditoriale.
 
+Pour toute arborescence ou liste de pages, utiliser .agents/skills/arborescence-router/SKILL.md.
+
 Ce dépôt contient le site éditorial et d’affiliation bloc-notes-numeriques.fr.
 
 ## Design
