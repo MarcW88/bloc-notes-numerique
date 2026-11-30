@@ -177,3 +177,19 @@ Pour toute création ou réécriture de `/methode-de-test/`, `/comment-nous-comp
 ## Maintenance mensuelle à la demande
 
 Pour « lance la maintenance mensuelle », suivre `docs/content-maintenance.md` et préparer le lot avec `scripts/maintenance_orchestrator.py prepare` (ou l'Action manuelle correspondante). Lire le workflow d'analyse sélectionné pour chaque page. La préparation n'est pas un audit. Exécuter les skills existants ici, enregistrer les vrais rapports avec `record`, puis n'appeler le content-workflow que pour LIGHT_UPDATE/DEEP_REWRITE. Conserver la validation humaine, l'état d'indexation et la chaîne de génération existante. Aucun appel API modèle ou service IA externe n'est requis par cette orchestration.
+
+## Vérifier la PR après chaque push
+
+Lire le résultat de **check-site-agents** après chaque push sur une PR. Si le contrôle est rouge, lire l’erreur, reprendre la passe en cause sur la page, corriger la trace à partir du travail réellement effectué, repousser et relire le résultat. Faire au maximum trois tentatives. Si le contrôle reste rouge, répondre **BLOQUÉ** avec l’erreur exacte et le lien du run. Répondre **FAIT** uniquement si le dernier run de la PR est vert.
+
+## Prochaine étape
+
+Terminer chaque réponse par une section « Prochaine étape ». Si la suite est déterminée, donner le message exact à envoyer dans un bloc de code. Si des décisions sont nécessaires, lister chaque décision et ses choix possibles.
+
+Après avoir rédigé une page et préparé sa PR pour validation, donner ce message à envoyer, avec le numéro réel de la PR :
+
+```text
+Page validée. OK fusion PR #N. Page suivante.
+```
+
+Quand le plan est terminé, conclure la section par « Plan terminé. ».
