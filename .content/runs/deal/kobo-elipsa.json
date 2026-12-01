@@ -1,0 +1,916 @@
+{
+  "workflow": "deal-content-workflow",
+  "type": "DEAL",
+  "context": {
+    "refresh": true
+  },
+  "steps": [
+    {
+      "name": "audit",
+      "status": "OK",
+      "checked": "Prix, accessoires et promotion.",
+      "corrected": "LIGHT_UPDATE.",
+      "evidence": "HTML rendu, registre Deal et audit daté du 1er décembre 2026."
+    },
+    {
+      "name": "intention",
+      "status": "OK",
+      "checked": "Répondre à la recherche d'une promotion réelle sans confondre prix courant et remise.",
+      "corrected": "Répondre à la recherche d'une promotion réelle sans confondre prix courant et remise.",
+      "evidence": "Prix, accessoires et promotion."
+    },
+    {
+      "name": "content-refresh",
+      "status": "OK",
+      "checked": "Conserver l'architecture et limiter la retouche aux faits devenus obsolètes.",
+      "corrected": "Conserver l'architecture et limiter la retouche aux faits devenus obsolètes.",
+      "evidence": "Prix, accessoires et promotion."
+    },
+    {
+      "name": "evidence-register",
+      "status": "OK",
+      "checked": "Reporter les prix, dates, statuts et sources officielles dans le registre Deal.",
+      "corrected": "Reporter les prix, dates, statuts et sources officielles dans le registre Deal.",
+      "evidence": "Prix, accessoires et promotion."
+    },
+    {
+      "name": "offer-classification",
+      "status": "OK",
+      "checked": "Distinguer PRICE_WATCH, EXPIRED et offre active vérifiée.",
+      "corrected": "Distinguer PRICE_WATCH, EXPIRED et offre active vérifiée.",
+      "evidence": "Prix, accessoires et promotion."
+    },
+    {
+      "name": "reference-price",
+      "status": "OK",
+      "checked": "Comparer uniquement un produit et une configuration équivalents.",
+      "corrected": "Comparer uniquement un produit et une configuration équivalents.",
+      "evidence": "Prix, accessoires et promotion."
+    },
+    {
+      "name": "affiliate-value",
+      "status": "OK",
+      "checked": "Maintenir une aide à la décision utile sans dépendre d'un lien marchand.",
+      "corrected": "Maintenir une aide à la décision utile sans dépendre d'un lien marchand.",
+      "evidence": "Prix, accessoires et promotion."
+    },
+    {
+      "name": "freshness",
+      "status": "OK",
+      "checked": "Dater le contrôle au 1er décembre 2026 et expirer les offres terminées.",
+      "corrected": "Dater le contrôle au 1er décembre 2026 et expirer les offres terminées.",
+      "evidence": "Prix, accessoires et promotion."
+    },
+    {
+      "name": "brief",
+      "status": "OK",
+      "checked": "LIGHT_UPDATE factuel, sans changement d'URL, canonical, robots ni structure.",
+      "corrected": "LIGHT_UPDATE factuel, sans changement d'URL, canonical, robots ni structure.",
+      "evidence": "Prix, accessoires et promotion."
+    },
+    {
+      "name": "writing",
+      "status": "OK",
+      "checked": "Réponse et coût comparable.",
+      "corrected": "Précision factuelle ciblée.",
+      "evidence": "HTML rendu, registre Deal et audit daté du 1er décembre 2026."
+    },
+    {
+      "name": "fact-check",
+      "status": "OK",
+      "checked": "Prix et composition officielle.",
+      "corrected": "Stylus 2 et SleepCover indiqués vendus séparément.",
+      "evidence": "Kobo officiel, 2026-12-01.",
+      "findings": {
+        "claim-01": {
+          "status": "CORRIGÉ",
+          "avant": "La configuration officielle inclut le Kobo Stylus 2.",
+          "après": "La boutique officielle précise que le Kobo Stylus 2 et la SleepCover sont vendus séparément."
+        },
+        "claim-02": {
+          "status": "ABSENT"
+        },
+        "claim-03": {
+          "status": "ABSENT"
+        },
+        "claim-04": {
+          "status": "ABSENT"
+        },
+        "claim-05": {
+          "status": "ABSENT"
+        },
+        "claim-06": {
+          "status": "ABSENT"
+        },
+        "claim-07": {
+          "status": "ABSENT"
+        },
+        "claim-08": {
+          "status": "ABSENT"
+        },
+        "claim-09": {
+          "status": "ABSENT"
+        },
+        "claim-10": {
+          "status": "ABSENT"
+        },
+        "claim-11": {
+          "status": "ABSENT"
+        },
+        "claim-12": {
+          "status": "ABSENT"
+        },
+        "claim-13": {
+          "status": "ABSENT"
+        },
+        "claim-14": {
+          "status": "ABSENT"
+        },
+        "source-01": {
+          "status": "ABSENT"
+        },
+        "source-02": {
+          "status": "ABSENT"
+        },
+        "source-03": {
+          "status": "ABSENT"
+        },
+        "source-04": {
+          "status": "ABSENT"
+        },
+        "source-05": {
+          "status": "ABSENT"
+        },
+        "source-06": {
+          "status": "ABSENT"
+        },
+        "review-01": {
+          "status": "ABSENT"
+        },
+        "review-02": {
+          "status": "ABSENT"
+        },
+        "review-03": {
+          "status": "ABSENT"
+        },
+        "review-04": {
+          "status": "ABSENT"
+        },
+        "review-05": {
+          "status": "ABSENT"
+        },
+        "review-06": {
+          "status": "ABSENT"
+        },
+        "experience-01": {
+          "status": "ABSENT"
+        },
+        "experience-02": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "humanizer",
+      "status": "OK",
+      "checked": "Formulations concrètes.",
+      "corrected": "Aucune retouche supplémentaire.",
+      "evidence": "HTML rendu, registre Deal et audit daté du 1er décembre 2026.",
+      "findings": {
+        "pattern-01": {
+          "status": "ABSENT"
+        },
+        "pattern-02": {
+          "status": "ABSENT"
+        },
+        "pattern-03": {
+          "status": "ABSENT"
+        },
+        "pattern-04": {
+          "status": "ABSENT"
+        },
+        "pattern-05": {
+          "status": "ABSENT"
+        },
+        "pattern-06": {
+          "status": "ABSENT"
+        },
+        "pattern-07": {
+          "status": "ABSENT"
+        },
+        "pattern-08": {
+          "status": "ABSENT"
+        },
+        "pattern-09": {
+          "status": "ABSENT"
+        },
+        "pattern-10": {
+          "status": "ABSENT"
+        },
+        "pattern-11": {
+          "status": "ABSENT"
+        },
+        "pattern-12": {
+          "status": "ABSENT"
+        },
+        "pattern-13": {
+          "status": "ABSENT"
+        },
+        "pattern-14": {
+          "status": "ABSENT"
+        },
+        "pattern-15": {
+          "status": "ABSENT"
+        },
+        "pattern-16": {
+          "status": "ABSENT"
+        },
+        "pattern-17": {
+          "status": "ABSENT"
+        },
+        "pattern-18": {
+          "status": "ABSENT"
+        },
+        "pattern-19": {
+          "status": "ABSENT"
+        },
+        "pattern-20": {
+          "status": "ABSENT"
+        },
+        "pattern-21": {
+          "status": "ABSENT"
+        },
+        "pattern-22": {
+          "status": "ABSENT"
+        },
+        "pattern-23": {
+          "status": "ABSENT"
+        },
+        "pattern-24": {
+          "status": "ABSENT"
+        },
+        "pattern-25": {
+          "status": "ABSENT"
+        },
+        "pattern-26": {
+          "status": "ABSENT"
+        },
+        "pattern-27": {
+          "status": "ABSENT"
+        },
+        "pattern-28": {
+          "status": "ABSENT"
+        },
+        "pattern-29": {
+          "status": "ABSENT"
+        },
+        "pattern-30": {
+          "status": "ABSENT"
+        },
+        "pattern-31": {
+          "status": "ABSENT"
+        },
+        "pattern-32": {
+          "status": "ABSENT"
+        },
+        "pattern-33": {
+          "status": "ABSENT"
+        },
+        "pattern-34": {
+          "status": "ABSENT"
+        },
+        "pattern-35": {
+          "status": "ABSENT"
+        },
+        "pattern-36": {
+          "status": "ABSENT"
+        },
+        "pattern-37": {
+          "status": "ABSENT"
+        },
+        "pattern-38": {
+          "status": "ABSENT"
+        },
+        "pattern-39": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "general-writing",
+      "status": "OK",
+      "checked": "Clarté du prix.",
+      "corrected": "Phrase non ambiguë.",
+      "evidence": "HTML rendu, registre Deal et audit daté du 1er décembre 2026.",
+      "findings": {
+        "principle-01": {
+          "status": "ABSENT"
+        },
+        "principle-02": {
+          "status": "ABSENT"
+        },
+        "principle-03": {
+          "status": "ABSENT"
+        },
+        "principle-04": {
+          "status": "ABSENT"
+        },
+        "principle-05": {
+          "status": "ABSENT"
+        },
+        "principle-06": {
+          "status": "ABSENT"
+        },
+        "principle-07": {
+          "status": "ABSENT"
+        },
+        "principle-08": {
+          "status": "ABSENT"
+        },
+        "principle-09": {
+          "status": "ABSENT"
+        },
+        "principle-10": {
+          "status": "ABSENT"
+        },
+        "principle-11": {
+          "status": "ABSENT"
+        },
+        "principle-12": {
+          "status": "ABSENT"
+        },
+        "principle-13": {
+          "status": "ABSENT"
+        },
+        "principle-14": {
+          "status": "ABSENT"
+        },
+        "principle-15": {
+          "status": "ABSENT"
+        },
+        "principle-16": {
+          "status": "ABSENT"
+        },
+        "word-rule-01": {
+          "status": "ABSENT"
+        },
+        "word-rule-02": {
+          "status": "ABSENT"
+        },
+        "word-rule-03": {
+          "status": "ABSENT"
+        },
+        "word-rule-04": {
+          "status": "ABSENT"
+        },
+        "pattern-01": {
+          "status": "ABSENT"
+        },
+        "pattern-02": {
+          "status": "ABSENT"
+        },
+        "pattern-03": {
+          "status": "ABSENT"
+        },
+        "pattern-04": {
+          "status": "ABSENT"
+        },
+        "pattern-05": {
+          "status": "ABSENT"
+        },
+        "pattern-06": {
+          "status": "ABSENT"
+        },
+        "pattern-07": {
+          "status": "ABSENT"
+        },
+        "pattern-08": {
+          "status": "ABSENT"
+        },
+        "pattern-09": {
+          "status": "ABSENT"
+        },
+        "pattern-10": {
+          "status": "ABSENT"
+        },
+        "pattern-11": {
+          "status": "ABSENT"
+        },
+        "pattern-12": {
+          "status": "ABSENT"
+        },
+        "pattern-13": {
+          "status": "ABSENT"
+        },
+        "pattern-14": {
+          "status": "ABSENT"
+        },
+        "pattern-15": {
+          "status": "ABSENT"
+        },
+        "pattern-16": {
+          "status": "ABSENT"
+        },
+        "pattern-17": {
+          "status": "ABSENT"
+        },
+        "pattern-18": {
+          "status": "ABSENT"
+        },
+        "pattern-19": {
+          "status": "ABSENT"
+        },
+        "pattern-20": {
+          "status": "ABSENT"
+        },
+        "pattern-21": {
+          "status": "ABSENT"
+        },
+        "pattern-22": {
+          "status": "ABSENT"
+        },
+        "pattern-23": {
+          "status": "ABSENT"
+        },
+        "pattern-24": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-01": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-02": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-03": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-04": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-05": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-06": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-07": {
+          "status": "ABSENT"
+        },
+        "meaning-and-voice-08": {
+          "status": "ABSENT"
+        },
+        "clarity-01": {
+          "status": "ABSENT"
+        },
+        "clarity-02": {
+          "status": "ABSENT"
+        },
+        "clarity-03": {
+          "status": "ABSENT"
+        },
+        "clarity-04": {
+          "status": "ABSENT"
+        },
+        "clarity-05": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-01": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-02": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-03": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-04": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-05": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-06": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-07": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-08": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-09": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-10": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-11": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-12": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-13": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-14": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-15": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-16": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-17": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-18": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-19": {
+          "status": "ABSENT"
+        },
+        "slop-patterns-20": {
+          "status": "ABSENT"
+        },
+        "final-read-01": {
+          "status": "ABSENT"
+        },
+        "final-read-02": {
+          "status": "ABSENT"
+        },
+        "final-read-03": {
+          "status": "ABSENT"
+        },
+        "final-read-04": {
+          "status": "ABSENT"
+        },
+        "final-read-05": {
+          "status": "ABSENT"
+        },
+        "final-read-06": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "anti-ai-slop",
+      "status": "OK",
+      "checked": "Emphase et généralités.",
+      "corrected": "Aucun signal bloquant.",
+      "evidence": "HTML rendu, registre Deal et audit daté du 1er décembre 2026.",
+      "findings": {
+        "review-rule-01": {
+          "status": "ABSENT"
+        },
+        "review-rule-02": {
+          "status": "ABSENT"
+        },
+        "review-rule-03": {
+          "status": "ABSENT"
+        },
+        "review-rule-04": {
+          "status": "ABSENT"
+        },
+        "review-rule-05": {
+          "status": "ABSENT"
+        },
+        "review-rule-06": {
+          "status": "ABSENT"
+        },
+        "workflow-check-01": {
+          "status": "ABSENT"
+        },
+        "workflow-check-02": {
+          "status": "ABSENT"
+        },
+        "workflow-check-03": {
+          "status": "ABSENT"
+        },
+        "workflow-check-04": {
+          "status": "ABSENT"
+        },
+        "workflow-check-05": {
+          "status": "ABSENT"
+        },
+        "workflow-check-06": {
+          "status": "ABSENT"
+        },
+        "workflow-check-07": {
+          "status": "ABSENT"
+        },
+        "signal-01": {
+          "status": "ABSENT"
+        },
+        "signal-02": {
+          "status": "ABSENT"
+        },
+        "signal-03": {
+          "status": "ABSENT"
+        },
+        "signal-04": {
+          "status": "ABSENT"
+        },
+        "signal-05": {
+          "status": "ABSENT"
+        },
+        "signal-06": {
+          "status": "ABSENT"
+        },
+        "signal-07": {
+          "status": "ABSENT"
+        },
+        "signal-08": {
+          "status": "ABSENT"
+        },
+        "signal-09": {
+          "status": "ABSENT"
+        },
+        "signal-10": {
+          "status": "ABSENT"
+        },
+        "signal-11": {
+          "status": "ABSENT"
+        },
+        "signal-12": {
+          "status": "ABSENT"
+        },
+        "signal-13": {
+          "status": "ABSENT"
+        },
+        "signal-14": {
+          "status": "ABSENT"
+        },
+        "signal-15": {
+          "status": "ABSENT"
+        },
+        "signal-16": {
+          "status": "ABSENT"
+        },
+        "signal-17": {
+          "status": "ABSENT"
+        },
+        "signal-18": {
+          "status": "ABSENT"
+        },
+        "signal-19": {
+          "status": "ABSENT"
+        },
+        "signal-20": {
+          "status": "ABSENT"
+        },
+        "signal-21": {
+          "status": "ABSENT"
+        },
+        "signal-22": {
+          "status": "ABSENT"
+        },
+        "signal-23": {
+          "status": "ABSENT"
+        },
+        "signal-24": {
+          "status": "ABSENT"
+        },
+        "signal-25": {
+          "status": "ABSENT"
+        },
+        "signal-26": {
+          "status": "ABSENT"
+        },
+        "signal-27": {
+          "status": "ABSENT"
+        },
+        "signal-28": {
+          "status": "ABSENT"
+        },
+        "signal-29": {
+          "status": "ABSENT"
+        },
+        "signal-30": {
+          "status": "ABSENT"
+        },
+        "signal-31": {
+          "status": "ABSENT"
+        },
+        "signal-32": {
+          "status": "ABSENT"
+        },
+        "signal-33": {
+          "status": "ABSENT"
+        },
+        "signal-34": {
+          "status": "ABSENT"
+        },
+        "signal-35": {
+          "status": "ABSENT"
+        },
+        "signal-36": {
+          "status": "ABSENT"
+        },
+        "signal-37": {
+          "status": "ABSENT"
+        },
+        "signal-38": {
+          "status": "ABSENT"
+        },
+        "signal-39": {
+          "status": "ABSENT"
+        },
+        "signal-40": {
+          "status": "ABSENT"
+        },
+        "signal-41": {
+          "status": "ABSENT"
+        },
+        "signal-42": {
+          "status": "ABSENT"
+        },
+        "signal-43": {
+          "status": "ABSENT"
+        },
+        "signal-44": {
+          "status": "ABSENT"
+        },
+        "signal-45": {
+          "status": "ABSENT"
+        },
+        "signal-46": {
+          "status": "ABSENT"
+        },
+        "signal-47": {
+          "status": "ABSENT"
+        },
+        "signal-48": {
+          "status": "ABSENT"
+        },
+        "signal-49": {
+          "status": "ABSENT"
+        },
+        "signal-50": {
+          "status": "ABSENT"
+        },
+        "signal-51": {
+          "status": "ABSENT"
+        },
+        "signal-52": {
+          "status": "ABSENT"
+        },
+        "signal-53": {
+          "status": "ABSENT"
+        },
+        "signal-54": {
+          "status": "ABSENT"
+        },
+        "signal-55": {
+          "status": "ABSENT"
+        },
+        "signal-56": {
+          "status": "ABSENT"
+        },
+        "signal-57": {
+          "status": "ABSENT"
+        },
+        "signal-58": {
+          "status": "ABSENT"
+        },
+        "signal-59": {
+          "status": "ABSENT"
+        },
+        "signal-60": {
+          "status": "ABSENT"
+        },
+        "signal-61": {
+          "status": "ABSENT"
+        },
+        "signal-62": {
+          "status": "ABSENT"
+        },
+        "remediation-01": {
+          "status": "ABSENT"
+        },
+        "remediation-02": {
+          "status": "ABSENT"
+        },
+        "remediation-03": {
+          "status": "ABSENT"
+        },
+        "remediation-04": {
+          "status": "ABSENT"
+        },
+        "remediation-05": {
+          "status": "ABSENT"
+        },
+        "remediation-06": {
+          "status": "ABSENT"
+        },
+        "remediation-07": {
+          "status": "ABSENT"
+        },
+        "remediation-08": {
+          "status": "ABSENT"
+        },
+        "remediation-09": {
+          "status": "ABSENT"
+        },
+        "remediation-10": {
+          "status": "ABSENT"
+        },
+        "remediation-11": {
+          "status": "ABSENT"
+        },
+        "remediation-12": {
+          "status": "ABSENT"
+        },
+        "remediation-13": {
+          "status": "ABSENT"
+        },
+        "remediation-14": {
+          "status": "ABSENT"
+        },
+        "remediation-15": {
+          "status": "ABSENT"
+        },
+        "remediation-16": {
+          "status": "ABSENT"
+        },
+        "remediation-17": {
+          "status": "ABSENT"
+        },
+        "remediation-18": {
+          "status": "ABSENT"
+        },
+        "remediation-19": {
+          "status": "ABSENT"
+        },
+        "remediation-20": {
+          "status": "ABSENT"
+        },
+        "remediation-21": {
+          "status": "ABSENT"
+        },
+        "remediation-22": {
+          "status": "ABSENT"
+        },
+        "remediation-23": {
+          "status": "ABSENT"
+        },
+        "remediation-24": {
+          "status": "ABSENT"
+        },
+        "remediation-25": {
+          "status": "ABSENT"
+        },
+        "remediation-26": {
+          "status": "ABSENT"
+        },
+        "remediation-27": {
+          "status": "ABSENT"
+        },
+        "remediation-28": {
+          "status": "ABSENT"
+        },
+        "remediation-29": {
+          "status": "ABSENT"
+        },
+        "remediation-30": {
+          "status": "ABSENT"
+        },
+        "remediation-31": {
+          "status": "ABSENT"
+        }
+      }
+    },
+    {
+      "name": "internal-linking-audit",
+      "status": "OK",
+      "checked": "Conserver les liens internes existants et leurs destinations valides.",
+      "corrected": "Conserver les liens internes existants et leurs destinations valides.",
+      "evidence": "Prix, accessoires et promotion."
+    },
+    {
+      "name": "seo",
+      "status": "OK",
+      "checked": "Conserver title, H1, canonical, robots et intention de recherche.",
+      "corrected": "Conserver title, H1, canonical, robots et intention de recherche.",
+      "evidence": "Prix, accessoires et promotion."
+    },
+    {
+      "name": "editorial-qa",
+      "status": "OK",
+      "checked": "Vérifier cohérence du HTML, du registre, des sources et absence de fausse urgence.",
+      "corrected": "Vérifier cohérence du HTML, du registre, des sources et absence de fausse urgence.",
+      "evidence": "Prix, accessoires et promotion."
+    },
+    {
+      "name": "PUBLISH_REVIEW",
+      "status": "OK",
+      "checked": "HTML, JSON, sources, robots, canonical et validateurs.",
+      "corrected": "URL et indexation inchangées.",
+      "evidence": "PASS deal/publication/affiliate.",
+      "result": "PASS — READY_FOR_HUMAN_VALIDATION",
+      "rendered_html": "bons-plans/kobo-elipsa/index.html",
+      "rendered_sha256": "216c0eeb370eb573978063e9b1d5ebead519ea284fad47f2db675e60ad3e9f61"
+    }
+  ]
+}

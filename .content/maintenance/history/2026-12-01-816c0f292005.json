@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "pages": [
+    {
+      "url": "/bons-plans/kindle-scribe/",
+      "reviewed_at": "2026-12-01",
+      "decision": "LIGHT_UPDATE",
+      "audit_report": ".content/reviews/maintenance-deal-kindle-scribe-2026-12-01.md"
+    },
+    {
+      "url": "/guides/bloc-notes-numerique-dropbox/",
+      "reviewed_at": "2026-12-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-guide-dropbox-2026-12-01.md"
+    },
+    {
+      "url": "/marques/boox/boox-note-air/",
+      "reviewed_at": "2026-12-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-brand-boox-note-air-2026-12-01.md"
+    },
+    {
+      "url": "/usages/prise-de-notes-professionnelle/",
+      "reviewed_at": "2026-12-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-usage-professionnel-2026-12-01.md"
+    },
+    {
+      "url": "/bons-plans/kobo-elipsa/",
+      "reviewed_at": "2026-12-01",
+      "decision": "LIGHT_UPDATE",
+      "audit_report": ".content/reviews/maintenance-deal-kobo-elipsa-2026-12-01.md"
+    },
+    {
+      "url": "/comparatifs/bloc-notes-numerique-sans-abonnement/",
+      "reviewed_at": "2026-12-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-comparison-sans-abonnement-2026-12-01.md"
+    },
+    {
+      "url": "/guides/bloc-notes-numerique-google-drive/",
+      "reviewed_at": "2026-12-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-guide-google-drive-2026-12-01.md"
+    },
+    {
+      "url": "/marques/boox/boox-tab-ultra/",
+      "reviewed_at": "2026-12-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-brand-boox-tab-ultra-2026-12-01.md"
+    },
+    {
+      "url": "/usages/prise-de-notes-reunion/",
+      "reviewed_at": "2026-12-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-usage-reunion-2026-12-01.md"
+    },
+    {
+      "url": "/bons-plans/remarkable/",
+      "reviewed_at": "2026-12-01",
+      "decision": "LIGHT_UPDATE",
+      "audit_report": ".content/reviews/maintenance-deal-remarkable-2026-12-01.md"
+    }
+  ]
+}

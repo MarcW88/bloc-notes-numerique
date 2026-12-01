@@ -1,1 +1,95 @@
-{"schema_version": 1, "pages": {}}
+{
+  "schema_version": 1,
+  "pages": {
+    "/bons-plans/kindle-scribe/": {
+      "last_reviewed": "2026-12-01",
+      "next_review": "2026-12-15",
+      "fingerprint": "eef087ec119a64593e8760f81e0d7584146177f22f1e91a4196977f0e67f4377",
+      "decision": "LIGHT_UPDATE",
+      "audit_report": ".content/reviews/maintenance-deal-kindle-scribe-2026-12-01.md",
+      "next_action": "CONTENT_WORKFLOW",
+      "content_workflow": ".agents/skills/deal-content-workflow/SKILL.md"
+    },
+    "/guides/bloc-notes-numerique-dropbox/": {
+      "last_reviewed": "2026-12-01",
+      "next_review": "2027-03-01",
+      "fingerprint": "dfcdd598cfdb059252b96ac4214016bcc947e01656034fd85f3a82660558c52b",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-guide-dropbox-2026-12-01.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/guide-content-workflow/SKILL.md"
+    },
+    "/marques/boox/boox-note-air/": {
+      "last_reviewed": "2026-12-01",
+      "next_review": "2027-01-15",
+      "fingerprint": "e1e6c9fe3f76bebbfaa35c6e33b6422598675bab6323bee85cc91dbe94dfa763",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-brand-boox-note-air-2026-12-01.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/brand-content-workflow/SKILL.md"
+    },
+    "/usages/prise-de-notes-professionnelle/": {
+      "last_reviewed": "2026-12-01",
+      "next_review": "2027-03-01",
+      "fingerprint": "ac202526e98bda01f6f439d85674d7dff9d6f02343c1a9914c319e1545b32f03",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-usage-professionnel-2026-12-01.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/usage-content-workflow/SKILL.md"
+    },
+    "/bons-plans/kobo-elipsa/": {
+      "last_reviewed": "2026-12-01",
+      "next_review": "2026-12-15",
+      "fingerprint": "34667a06667fce9863bebff5d79947247b17a6d99090c1c8e89722bf8063c2c6",
+      "decision": "LIGHT_UPDATE",
+      "audit_report": ".content/reviews/maintenance-deal-kobo-elipsa-2026-12-01.md",
+      "next_action": "CONTENT_WORKFLOW",
+      "content_workflow": ".agents/skills/deal-content-workflow/SKILL.md"
+    },
+    "/comparatifs/bloc-notes-numerique-sans-abonnement/": {
+      "last_reviewed": "2026-12-01",
+      "next_review": "2026-12-31",
+      "fingerprint": "9ea09316165cdca8029408bdf9dcbdecaa4791d651752752043bd194dfd05fea",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-comparison-sans-abonnement-2026-12-01.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/comparison-content-workflow/SKILL.md"
+    },
+    "/guides/bloc-notes-numerique-google-drive/": {
+      "last_reviewed": "2026-12-01",
+      "next_review": "2027-03-01",
+      "fingerprint": "edad420cf4607de07b95c19fa7f5dfdcb2bedc38d30281e30aa737519e7bc40f",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-guide-google-drive-2026-12-01.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/guide-content-workflow/SKILL.md"
+    },
+    "/marques/boox/boox-tab-ultra/": {
+      "last_reviewed": "2026-12-01",
+      "next_review": "2027-01-15",
+      "fingerprint": "da1e96a08801fffe508122a4480c82c2d532b282d34e9206697befbc7f1b6d67",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-brand-boox-tab-ultra-2026-12-01.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/brand-content-workflow/SKILL.md"
+    },
+    "/usages/prise-de-notes-reunion/": {
+      "last_reviewed": "2026-12-01",
+      "next_review": "2027-03-01",
+      "fingerprint": "49b7bb9acb84c3af69c2d92c1deeb85604d9faa1157d0af991c7b05e52367d71",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-usage-reunion-2026-12-01.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/usage-content-workflow/SKILL.md"
+    },
+    "/bons-plans/remarkable/": {
+      "last_reviewed": "2026-12-01",
+      "next_review": "2026-12-15",
+      "fingerprint": "11b202adf8b56665fe3811643031356349161f4a4ac79a0fcaa5989794d8478b",
+      "decision": "LIGHT_UPDATE",
+      "audit_report": ".content/reviews/maintenance-deal-remarkable-2026-12-01.md",
+      "next_action": "CONTENT_WORKFLOW",
+      "content_workflow": ".agents/skills/deal-content-workflow/SKILL.md"
+    }
+  }
+}
