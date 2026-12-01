@@ -6,9 +6,9 @@ Do not edit a live offer in prose without updating its evidence record first.
 
 DEAL_STATUS_LABEL = {
     "/bons-plans/bloc-notes-numerique/": "Offres vérifiées le 10 septembre 2026",
-    "/bons-plans/remarkable/": "Offres vérifiées le 10 septembre 2026",
-    "/bons-plans/kindle-scribe/": "Prix vérifiés le 9 septembre 2026",
-    "/bons-plans/kobo-elipsa/": "Prix vérifié le 9 septembre 2026",
+    "/bons-plans/remarkable/": "Offres vérifiées le 1er décembre 2026",
+    "/bons-plans/kindle-scribe/": "Prix vérifiés le 1er décembre 2026",
+    "/bons-plans/kobo-elipsa/": "Prix vérifié le 1er décembre 2026",
     "/bons-plans/boox/": "Offres vérifiées le 10 septembre 2026",
     "/bons-plans/bloc-notes-numerique-occasion/": "Canaux vérifiés le 10 septembre 2026",
     "/bons-plans/black-friday/": "Préparation vérifiée le 10 septembre 2026",
@@ -59,7 +59,7 @@ DEAL_CONTENT = {
     ''',
 
     "/bons-plans/remarkable/": r'''
-      <p>Le 10 septembre 2026, les réductions reMarkable les plus claires ne concernent pas directement le prix de base des tablettes : elles apparaissent surtout dans certains bundles Paper Pro. Le bon calcul consiste donc à comparer le pack au panier que vous auriez réellement acheté.</p>
+      <p>Au 1er décembre 2026, aucune réduction reMarkable active n'est confirmée. La campagne Black Week offrant 100 € d'économie sur certains bundles Paper Pro et Paper Pro Move s'est terminée le 1er décembre à 9 h (heure de Paris) : elle sert désormais de repère historique, pas d'offre achetable.</p>
 
       <h2 id="prix-reference">Prix de référence reMarkable</h2>
       <table>
@@ -68,8 +68,8 @@ DEAL_CONTENT = {
       </table>
       <p>Ces niveaux servent de référence pour juger une future promotion. Une baisse réelle doit être comparée au même modèle et à la même configuration.</p>
 
-      <h2 id="bundles">Bundles Paper Pro : 49 € d'écart vérifié</h2>
-      <p>Le pack Paper Pro avec Marker Plus et Book Folio est affiché à 849 €, contre une référence de 898 € pour les éléments séparés. Le pack avec Marker Plus et Type Folio est affiché à 899 €, contre 948 €. Dans les deux cas, l'écart observé est de 49 €.</p>
+      <h2 id="bundles">Black Week : offre terminée</h2>
+      <p>reMarkable annonçait 100 € d'économie sur des bundles éligibles Paper Pro et Paper Pro Move. La page officielle fixe toutefois la fin de l'opération au 1er décembre 2026 à 9 h (heure de Paris). Nous ne la présentons donc plus comme active.</p>
       <p>Ce gain n'a de valeur que si vous vouliez déjà l'étui ou le clavier. Pour quelqu'un qui cherche simplement la tablette et le stylet standard, le prix de départ reste plus pertinent qu'un bundle plus cher.</p>
 
       <h2 id="reconditionne">Et le reconditionné ?</h2>
@@ -84,14 +84,14 @@ DEAL_CONTENT = {
     ''',
 
     "/bons-plans/kindle-scribe/": r'''
-      <p>Aucune promotion Amazon actuelle suffisamment solide n'est confirmée au 9 septembre 2026 pour être présentée ici comme offre active. C'est volontaire : la gamme Kindle Scribe a plusieurs générations et une baisse sur un ancien modèle peut facilement être confondue avec une remise sur la gamme actuelle.</p>
+      <p>Aucune promotion Amazon actuelle suffisamment solide n'est confirmée au 1er décembre 2026 pour être présentée ici comme offre active. C'est volontaire : la gamme Kindle Scribe a plusieurs générations et une baisse sur un ancien modèle peut facilement être confondue avec une remise sur la gamme actuelle.</p>
 
       <h2 id="repere-prix">Les repères de prix utiles</h2>
-      <p>Amazon avait lancé la génération 2024 du Kindle Scribe à partir de 429,99 €. Le marché montre aujourd'hui encore des variantes de cette génération à des prix différents selon le stockage et le vendeur. La Scribe Colorsoft 64 Go de la génération 2026 est, elle, affichée à 699,99 € chez Boulanger au moment de notre contrôle.</p>
+      <p>Amazon avait lancé la génération 2024 du Kindle Scribe à partir de 429,99 €. Sur la boutique officielle, le Kindle Scribe noir et blanc est désormais affiché à partir de 449,99 €, tandis que le Kindle Scribe Colorsoft 64 Go, présenté comme modèle 2025, est affiché à 649,99 €. Ces tarifs sont des prix courants, pas des promotions vérifiées.</p>
       <p>Ces deux produits ne doivent pas être comparés comme s'ils étaient identiques : une ancienne Scribe noir et blanc bradée peut être un meilleur achat budgétaire sans pour autant constituer une remise sur la Colorsoft.</p>
 
       <h2 id="historique">Une vraie baisse a déjà eu lieu en août</h2>
-      <p>Le 11 août 2026, Numerama rapportait une promotion Amazon à 329,99 € sur une Kindle Scribe 64 Go d'ancienne génération. Nous conservons ce prix comme repère historique : il montre que cette gamme peut connaître des baisses significatives. Mais cette offre n'est pas considérée active le 9 septembre.</p>
+      <p>Le 11 août 2026, Numerama rapportait une promotion Amazon à 329,99 € sur une Kindle Scribe 64 Go d'ancienne génération. Nous conservons ce prix comme repère historique : il montre que cette gamme peut connaître des baisses significatives. Mais cette offre n'est pas considérée active le 1er décembre.</p>
 
       <h2 id="seuil">Quel seuil surveiller ?</h2>
       <p>Pour l'ancienne génération, un retour autour de 330 € sur une configuration comparable mérite d'être regardé de près. Entre 330 € et le prix catalogue d'origine, l'intérêt dépend du stockage, de l'état du produit et de l'écart avec la génération plus récente. Pour la Colorsoft, nous n'affichons aucun « seuil magique » tant qu'un historique français suffisant n'est pas disponible.</p>
@@ -100,14 +100,14 @@ DEAL_CONTENT = {
       <p>Kindle Scribe reste d'abord une liseuse Kindle avec prise de notes. Si votre besoin principal est la lecture et l'annotation, elle peut être cohérente ; si vous cherchez un environnement plus ouvert ou des workflows professionnels spécifiques, comparez d'abord les appareils. Voir <a href="/comparatifs/kindle-scribe-vs-remarkable/">Kindle Scribe vs reMarkable</a> et <a href="/comparatifs/kindle-scribe-vs-kobo-elipsa/">Kindle Scribe vs Kobo Elipsa</a>.</p>
 
       <h2 id="sources">Sources consultées</h2>
-      <ul class="source-list"><li><a href="https://www.aboutamazon.fr/actualites/innovations/decouvrez-la-nouvelle-gamme-de-kindle-y-compris-le-premier-kindle-couleur" rel="noopener noreferrer">Amazon France : lancement Kindle Scribe 2024</a></li><li><a href="https://www.numerama.com/tech/2309717-amazon-brade-de-150-e-sa-liseuse-premium-kindle-scribe-qui-fait-carnet-de-notes.html" rel="noopener noreferrer">Numerama : promotion du 11 août 2026</a></li><li><a href="https://www.boulanger.com/ref/1240827" rel="noopener noreferrer">Boulanger : Kindle Scribe Colorsoft 64 Go</a></li></ul>
+      <ul class="source-list"><li><a href="https://www.amazon.fr/kindle-scribe" rel="noopener noreferrer">Amazon France : gamme Kindle Scribe et prix courants</a></li><li><a href="https://www.aboutamazon.fr/actualites/innovations/decouvrez-la-nouvelle-gamme-de-kindle-y-compris-le-premier-kindle-couleur" rel="noopener noreferrer">Amazon France : lancement Kindle Scribe 2024</a></li><li><a href="https://www.numerama.com/tech/2309717-amazon-brade-de-150-e-sa-liseuse-premium-kindle-scribe-qui-fait-carnet-de-notes.html" rel="noopener noreferrer">Numerama : promotion du 11 août 2026</a></li></ul>
     ''',
 
     "/bons-plans/kobo-elipsa/": r'''
-      <p>La Kobo Elipsa 2E est affichée 399,99 € sur la boutique officielle au 9 septembre 2026. Nous ne voyons pas de promotion constructeur clairement vérifiée à cette date : le tarif actuel sert donc de prix de référence, pas de « bon plan » artificiel.</p>
+      <p>La Kobo Elipsa 2E est affichée 399,99 € sur la boutique officielle au 1er décembre 2026. Nous ne voyons pas de promotion constructeur clairement vérifiée à cette date : le tarif actuel sert donc de prix de référence, pas de « bon plan » artificiel.</p>
 
       <h2 id="prix-reference">399,99 € : le repère actuel</h2>
-      <p>La configuration officielle inclut le Kobo Stylus 2. C'est important pour comparer correctement les offres : un marchand moins cher qui vend une configuration différente ne constitue pas forcément une économie réelle une fois le stylet ajouté.</p>
+      <p>La boutique officielle précise que le Kobo Stylus 2 et la SleepCover sont vendus séparément. C'est important pour comparer correctement les offres : le coût de ces accessoires ne doit pas être présenté comme inclus dans le prix de la liseuse.</p>
 
       <h2 id="bonne-remise">À partir de quand une offre devient intéressante ?</h2>
       <p>Le signal le plus simple est une baisse nette sous 399,99 € à configuration équivalente, chez Kobo ou un revendeur identifiable. Nous préférons ne pas inventer un seuil arbitraire de -10 % ou -20 % : une réduction plus petite peut être utile si elle porte sur le bon bundle, tandis qu'une grosse remise peut cacher un produit d'exposition, un stock ancien ou un pack incomplet.</p>
