@@ -1,1 +1,74 @@
-{"workflow":"deal-content-workflow","type":"DEAL","context":{"refresh":true,"audit":".content/reviews/maintenance-deal-remarkable-2026-12-01.md"},"steps":[{"name":"audit","status":"OK","checked":"Prix, bundles et fin de Black Week.","corrected":"LIGHT_UPDATE."},{"name":"fact-check","status":"OK","checked":"Prix et conditions Black Week.","corrected":"Offres actives remplacées par campagne expirée à 09:00 CET.","evidence":"reMarkable officiel, 2026-12-01.","findings":{"claim-01":{"status":"CORRIGÉ","avant":"Le pack Paper Pro avec Marker Plus et Book Folio est affiché à 849 €, contre une référence de 898 € pour les éléments séparés.","après":"reMarkable annonçait 100 € d'économie sur des bundles éligibles Paper Pro et Paper Pro Move."},"review-05":{"status":"CORRIGÉ","avant":"Bundles Paper Pro : 49 € d'écart vérifié","après":"Black Week : offre terminée"}}},{"name":"writing","status":"OK","checked":"Statut et fausse urgence.","corrected":"Fin et statut historique explicites."},{"name":"humanizer","status":"OK","checked":"Formulations concrètes.","corrected":"Aucune retouche supplémentaire."},{"name":"general-writing","status":"OK","checked":"Chronologie.","corrected":"Offre expirée séparée des prix."},{"name":"anti-ai-slop","status":"OK","checked":"Emphase commerciale.","corrected":"Aucun signal bloquant."},{"name":"render","status":"OK","checked":"Rendu Deal et affiliation.","corrected":"Aucune modification parasite."},{"name":"PUBLISH_REVIEW","status":"OK","checked":"HTML, JSON, sources, robots, canonical et validateurs.","corrected":"URL et indexation inchangées.","evidence":"PASS deal/publication/affiliate.","result":"PASS — READY_FOR_HUMAN_VALIDATION","rendered_html":"bons-plans/remarkable/index.html","rendered_sha256":"3429f950e136843e214e1e586a57136f79da652515f9d21ecfea37ce1f1f9c6d"}]}
+{
+  "workflow": "deal-content-workflow",
+  "type": "DEAL",
+  "context": {
+    "refresh": true
+  },
+  "steps": [
+    {
+      "name": "audit",
+      "status": "OK",
+      "checked": "Prix, bundles et fin de Black Week.",
+      "corrected": "LIGHT_UPDATE."
+    },
+    {
+      "name": "fact-check",
+      "status": "OK",
+      "checked": "Prix et conditions Black Week.",
+      "corrected": "Offres actives remplacées par campagne expirée à 09:00 CET.",
+      "evidence": "reMarkable officiel, 2026-12-01.",
+      "findings": {
+        "claim-01": {
+          "status": "CORRIGÉ",
+          "avant": "Le pack Paper Pro avec Marker Plus et Book Folio est affiché à 849 €, contre une référence de 898 € pour les éléments séparés.",
+          "après": "reMarkable annonçait 100 € d'économie sur des bundles éligibles Paper Pro et Paper Pro Move."
+        },
+        "review-05": {
+          "status": "CORRIGÉ",
+          "avant": "Bundles Paper Pro : 49 € d'écart vérifié",
+          "après": "Black Week : offre terminée"
+        }
+      }
+    },
+    {
+      "name": "writing",
+      "status": "OK",
+      "checked": "Statut et fausse urgence.",
+      "corrected": "Fin et statut historique explicites."
+    },
+    {
+      "name": "humanizer",
+      "status": "OK",
+      "checked": "Formulations concrètes.",
+      "corrected": "Aucune retouche supplémentaire."
+    },
+    {
+      "name": "general-writing",
+      "status": "OK",
+      "checked": "Chronologie.",
+      "corrected": "Offre expirée séparée des prix."
+    },
+    {
+      "name": "anti-ai-slop",
+      "status": "OK",
+      "checked": "Emphase commerciale.",
+      "corrected": "Aucun signal bloquant."
+    },
+    {
+      "name": "render",
+      "status": "OK",
+      "checked": "Rendu Deal et affiliation.",
+      "corrected": "Aucune modification parasite."
+    },
+    {
+      "name": "PUBLISH_REVIEW",
+      "status": "OK",
+      "checked": "HTML, JSON, sources, robots, canonical et validateurs.",
+      "corrected": "URL et indexation inchangées.",
+      "evidence": "PASS deal/publication/affiliate.",
+      "result": "PASS — READY_FOR_HUMAN_VALIDATION",
+      "rendered_html": "bons-plans/remarkable/index.html",
+      "rendered_sha256": "3429f950e136843e214e1e586a57136f79da652515f9d21ecfea37ce1f1f9c6d"
+    }
+  ]
+}
