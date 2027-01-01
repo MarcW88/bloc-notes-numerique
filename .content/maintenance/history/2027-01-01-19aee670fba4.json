@@ -1,0 +1,64 @@
+{
+  "pages": [
+    {
+      "url": "/bons-plans/remarkable/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    },
+    {
+      "url": "/comparatifs/boox-vs-supernote/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    },
+    {
+      "url": "/guides/bloc-notes-numerique-onedrive/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    },
+    {
+      "url": "/marques/kindle-scribe/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    },
+    {
+      "url": "/usages/remplacer-cahiers-papier/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    },
+    {
+      "url": "/comparatifs/kindle-scribe-vs-kobo-elipsa/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    },
+    {
+      "url": "/guides/choisir-bloc-notes-numerique/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    },
+    {
+      "url": "/marques/kobo-elipsa/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    },
+    {
+      "url": "/comparatifs/kindle-scribe-vs-remarkable/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    },
+    {
+      "url": "/guides/convertir-notes-manuscrites-en-texte/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    }
+  ]
+}
