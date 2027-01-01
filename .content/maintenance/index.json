@@ -1,1 +1,95 @@
-{"schema_version": 1, "pages": {}}
+{
+  "schema_version": 1,
+  "pages": {
+    "/bons-plans/remarkable/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-01-15",
+      "fingerprint": "11b202adf8b56665fe3811643031356349161f4a4ac79a0fcaa5989794d8478b",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/deal-content-workflow/SKILL.md"
+    },
+    "/comparatifs/boox-vs-supernote/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-01-31",
+      "fingerprint": "8779e07db8c108aab2d83176d4b4386483771feb7f30d5454f46748f1f6e0890",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/comparison-content-workflow/SKILL.md"
+    },
+    "/guides/bloc-notes-numerique-onedrive/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-04-01",
+      "fingerprint": "fa4e1a93f6160eb3d9931f2d754120f6f0ce3bc0d3dc224e994855665c85fc1e",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/guide-content-workflow/SKILL.md"
+    },
+    "/marques/kindle-scribe/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-02-15",
+      "fingerprint": "a084783f39005a956dbdfbf215c34a59209de2e9e81859cdbf5e03b3d5f9b6df",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/brand-content-workflow/SKILL.md"
+    },
+    "/usages/remplacer-cahiers-papier/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-04-01",
+      "fingerprint": "dfaeabe2392d9c45a728e03abdca2b010b082dbab08a98486df802f81bc95158",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/usage-content-workflow/SKILL.md"
+    },
+    "/comparatifs/kindle-scribe-vs-kobo-elipsa/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-01-31",
+      "fingerprint": "108818f51adc29000025a8e064a48dd5064d8e998a69fe052f9d00cf764bb598",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/comparison-content-workflow/SKILL.md"
+    },
+    "/guides/choisir-bloc-notes-numerique/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-04-01",
+      "fingerprint": "2fd4f415c3ddd1f2bfb03447ab641a07dc7bb00cd1efb017592041ab39163f49",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/guide-content-workflow/SKILL.md"
+    },
+    "/marques/kobo-elipsa/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-02-15",
+      "fingerprint": "d1012dcc4c8f9471bef0cd2e26d761a4fed4269598df70117e6acc011b563da7",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/brand-content-workflow/SKILL.md"
+    },
+    "/comparatifs/kindle-scribe-vs-remarkable/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-01-31",
+      "fingerprint": "89182c985f236e157fc0c8935f4d7d1e4bed7f53bc7c851d436bb4ffc22fea8d",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/comparison-content-workflow/SKILL.md"
+    },
+    "/guides/convertir-notes-manuscrites-en-texte/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-04-01",
+      "fingerprint": "8589c3371e102f06034182010949835e2966a9c8f1619eb5c17ebb48fa9600ad",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/guide-content-workflow/SKILL.md"
+    }
+  }
+}
